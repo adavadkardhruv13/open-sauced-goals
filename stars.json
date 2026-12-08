@@ -1,21 +1,21 @@
 [
   {
     "full_name": "tambo-ai/tambo",
-    "stargazers_count": 11225,
+    "stargazers_count": 11226,
     "open_issues_count": 58,
-    "forks_count": 579
+    "forks_count": 578
   },
   {
     "full_name": "punkpeye/awesome-mcp-servers",
-    "stargazers_count": 98798,
-    "open_issues_count": 6163,
-    "forks_count": 21626
+    "stargazers_count": 98937,
+    "open_issues_count": 6619,
+    "forks_count": 22003
   },
   {
     "full_name": "DigitalPlatDev/FreeDomain",
-    "stargazers_count": 210090,
+    "stargazers_count": 210479,
     "open_issues_count": 40,
-    "forks_count": 4721
+    "forks_count": 4725
   },
   {
     "full_name": "Knighthawk-Leo/Awesome_Python_Scripts",
@@ -37,21 +37,21 @@
   },
   {
     "full_name": "keploy/keploy",
-    "stargazers_count": 20087,
-    "open_issues_count": 835,
-    "forks_count": 2487
+    "stargazers_count": 20163,
+    "open_issues_count": 858,
+    "forks_count": 2495
   },
   {
     "full_name": "vagabond-systems/forage-lyft-starter-repo",
-    "stargazers_count": 112,
+    "stargazers_count": 113,
     "open_issues_count": 84,
-    "forks_count": 2295
+    "forks_count": 2294
   },
   {
     "full_name": "riti2409/Resources-for-preparation-Of-Placements",
-    "stargazers_count": 3763,
+    "stargazers_count": 3764,
     "open_issues_count": 11,
-    "forks_count": 907
+    "forks_count": 908
   },
   {
     "full_name": "sajib1066/django-event-management",
@@ -67,15 +67,15 @@
   },
   {
     "full_name": "fineanmol/Hacktoberfest2026",
-    "stargazers_count": 2661,
+    "stargazers_count": 2660,
     "open_issues_count": 21,
-    "forks_count": 8584
+    "forks_count": 8585
   },
   {
     "full_name": "ossamamehmood/Hacktoberfest",
     "stargazers_count": 1343,
     "open_issues_count": 53,
-    "forks_count": 4947
+    "forks_count": 4945
   },
   {
     "full_name": "rohitg00/DevOpsCommunity",
@@ -85,26 +85,26 @@
   },
   {
     "full_name": "kubescape/kubescape",
-    "stargazers_count": 12035,
-    "open_issues_count": 122,
-    "forks_count": 1152
+    "stargazers_count": 12040,
+    "open_issues_count": 147,
+    "forks_count": 1160
   },
   {
     "full_name": "bregman-arie/devops-exercises",
-    "stargazers_count": 87066,
-    "open_issues_count": 59,
-    "forks_count": 20714
+    "stargazers_count": 87094,
+    "open_issues_count": 60,
+    "forks_count": 20720
   },
   {
     "full_name": "in28minutes/devops-master-class",
-    "stargazers_count": 3006,
+    "stargazers_count": 3008,
     "open_issues_count": 27,
-    "forks_count": 6831
+    "forks_count": 6835
   },
   {
     "full_name": "kubernetes/kubernetes",
-    "stargazers_count": 129222,
-    "open_issues_count": 3355,
-    "forks_count": 45056
+    "stargazers_count": 128993,
+    "open_issues_count": 3418,
+    "forks_count": 45070
   }
 ]
