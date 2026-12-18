@@ -1,21 +1,21 @@
 [
   {
     "full_name": "tambo-ai/tambo",
-    "stargazers_count": 11233,
+    "stargazers_count": 11234,
     "open_issues_count": 59,
-    "forks_count": 576
+    "forks_count": 574
   },
   {
     "full_name": "punkpeye/awesome-mcp-servers",
-    "stargazers_count": 99216,
-    "open_issues_count": 7485,
-    "forks_count": 22769
+    "stargazers_count": 99326,
+    "open_issues_count": 7815,
+    "forks_count": 23054
   },
   {
     "full_name": "DigitalPlatDev/FreeDomain",
-    "stargazers_count": 211274,
-    "open_issues_count": 46,
-    "forks_count": 4737
+    "stargazers_count": 211541,
+    "open_issues_count": 47,
+    "forks_count": 4745
   },
   {
     "full_name": "Knighthawk-Leo/Awesome_Python_Scripts",
@@ -37,9 +37,9 @@
   },
   {
     "full_name": "keploy/keploy",
-    "stargazers_count": 20241,
-    "open_issues_count": 886,
-    "forks_count": 2512
+    "stargazers_count": 20266,
+    "open_issues_count": 895,
+    "forks_count": 2518
   },
   {
     "full_name": "vagabond-systems/forage-lyft-starter-repo",
@@ -67,44 +67,44 @@
   },
   {
     "full_name": "fineanmol/Hacktoberfest2026",
-    "stargazers_count": 2660,
+    "stargazers_count": 2661,
     "open_issues_count": 22,
-    "forks_count": 8585
+    "forks_count": 8582
   },
   {
     "full_name": "ossamamehmood/Hacktoberfest",
-    "stargazers_count": 1344,
+    "stargazers_count": 1343,
     "open_issues_count": 53,
-    "forks_count": 4941
+    "forks_count": 4940
   },
   {
     "full_name": "rohitg00/DevOpsCommunity",
     "stargazers_count": 994,
-    "open_issues_count": 6,
+    "open_issues_count": 7,
     "forks_count": 260
   },
   {
     "full_name": "kubescape/kubescape",
-    "stargazers_count": 12058,
-    "open_issues_count": 260,
-    "forks_count": 1173
+    "stargazers_count": 12067,
+    "open_issues_count": 185,
+    "forks_count": 1181
   },
   {
     "full_name": "bregman-arie/devops-exercises",
-    "stargazers_count": 87172,
+    "stargazers_count": 87182,
     "open_issues_count": 59,
-    "forks_count": 20735
+    "forks_count": 20739
   },
   {
     "full_name": "in28minutes/devops-master-class",
     "stargazers_count": 3010,
     "open_issues_count": 27,
-    "forks_count": 6834
+    "forks_count": 6835
   },
   {
     "full_name": "kubernetes/kubernetes",
-    "stargazers_count": 127705,
-    "open_issues_count": 3532,
-    "forks_count": 44950
+    "stargazers_count": 127775,
+    "open_issues_count": 3398,
+    "forks_count": 44598
   }
 ]
